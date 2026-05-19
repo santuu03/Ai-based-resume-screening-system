@@ -1,0 +1,62 @@
+{
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c", "c++", "c#", "ruby",
+    "php", "swift", "kotlin", "go", "rust", "scala", "r", "matlab", "perl",
+    "shell", "bash", "powershell", "dart", "lua", "haskell", "elixir",
+    "clojure", "fortran", "cobol", "assembly", "vhdl", "verilog", "sql",
+    "plsql", "tsql", "html", "css", "sass", "less"
+  ],
+  "frameworks_libraries": [
+    "react", "angular", "vue", "svelte", "next.js", "nuxt.js", "gatsby",
+    "django", "flask", "fastapi", "express", "nest.js", "spring", "spring boot",
+    "laravel", "rails", "asp.net", ".net core", "jquery", "bootstrap", "tailwind",
+    "material-ui", "ant design", "redux", "mobx", "graphql", "apollo",
+    "pandas", "numpy", "scikit-learn", "tensorflow", "pytorch", "keras",
+    "opencv", "nltk", "spacy", "huggingface", "xgboost", "lightgbm", "seaborn",
+    "matplotlib", "plotly", "scipy", "pyspark", "hadoop", "spark", "kafka",
+    "celery", "asyncio", "sqlalchemy", "mongoose", "prisma", "hibernate"
+  ],
+  "databases": [
+    "mysql", "postgresql", "sqlite", "mongodb", "redis", "elasticsearch",
+    "cassandra", "dynamodb", "firebase", "supabase", "oracle", "mssql",
+    "mariadb", "couchdb", "neo4j", "influxdb", "clickhouse", "bigquery",
+    "snowflake", "redshift"
+  ],
+  "cloud_devops": [
+    "aws", "azure", "gcp", "google cloud", "docker", "kubernetes", "terraform",
+    "ansible", "jenkins", "gitlab ci", "github actions", "circleci", "travis ci",
+    "nginx", "apache", "linux", "unix", "heroku", "vercel", "netlify",
+    "cloudflare", "s3", "ec2", "lambda", "rds", "ecs", "eks", "helm",
+    "prometheus", "grafana", "elk stack", "datadog", "new relic"
+  ],
+  "tools_practices": [
+    "git", "github", "gitlab", "bitbucket", "jira", "confluence", "trello",
+    "agile", "scrum", "kanban", "ci/cd", "tdd", "bdd", "devops", "mlops",
+    "rest api", "soap", "graphql", "microservices", "serverless", "event-driven",
+    "design patterns", "solid principles", "clean code", "code review",
+    "unit testing", "integration testing", "selenium", "pytest", "jest",
+    "cypress", "postman", "swagger", "openapi", "oauth", "jwt", "saml",
+    "websocket", "grpc", "message queue", "rabbitmq", "sqs"
+  ],
+  "data_ai_ml": [
+    "machine learning", "deep learning", "natural language processing", "nlp",
+    "computer vision", "data science", "data engineering", "data analysis",
+    "data visualization", "statistics", "probability", "linear algebra",
+    "neural networks", "cnn", "rnn", "lstm", "transformer", "bert", "gpt",
+    "reinforcement learning", "recommendation systems", "time series",
+    "anomaly detection", "feature engineering", "model deployment",
+    "a/b testing", "etl", "data pipeline", "data warehouse", "data lake",
+    "business intelligence", "tableau", "power bi", "looker", "dbt"
+  ],
+  "soft_skills": [
+    "leadership", "teamwork", "communication", "problem solving", "critical thinking",
+    "project management", "time management", "adaptability", "creativity",
+    "collaboration", "mentoring", "presentation", "documentation"
+  ],
+  "certifications_concepts": [
+    "aws certified", "azure certified", "google certified", "pmp", "six sigma",
+    "iso", "itil", "cpa", "cissp", "comptia", "ccna", "ccnp", "ceh",
+    "blockchain", "web3", "smart contracts", "solidity", "defi", "nft",
+    "iot", "embedded systems", "robotics", "augmented reality", "ar/vr"
+  ]
+}
